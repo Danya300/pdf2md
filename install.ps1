@@ -1,4 +1,4 @@
-#requires -Version 5.1
+﻿#requires -Version 5.1
 <#
 .SYNOPSIS
     Установка pdf2md для Windows x64: бинарник + модель из GitHub Release + Streamlit UI.
@@ -61,7 +61,7 @@ if ($InstallDir -match '[^\u0000-\u007F]') {
 $python = (Get-Command python -ErrorAction SilentlyContinue)
 if (-not $SkipUi -and -not $python) {
     Write-Warn 'python не найден в PATH — веб-интерфейс не будет установлен. Используйте -SkipUi, чтобы убрать это предупреждение.'
-    $SkipUi = [switch]$true
+    $SkipUi = $true
 }
 
 # --- релиз ------------------------------------------------------------------

@@ -1,4 +1,4 @@
-# PDF -> Markdown (layout-aware, DocLayoutNet/NCNN)
+﻿# PDF -> Markdown (layout-aware, DocLayoutNet/NCNN)
 # Usage:
 #   .\convert.ps1 input.pdf
 #   .\convert.ps1 input.pdf out.md
