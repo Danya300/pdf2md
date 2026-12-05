@@ -80,6 +80,13 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 .\install.ps1 -Force
 ```
 
+Можно поставить **прямо в скачанный каталог**, чтобы `convert.ps1` и
+`start-ui.cmd` лежали рядом с исходниками (каталог должен быть без кириллицы):
+
+```powershell
+.\install.ps1 -InstallDir $PWD -Force
+```
+
 ## CLI
 
 ```powershell
