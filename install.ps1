@@ -125,9 +125,11 @@ finally {
 $repoRoot = $PSScriptRoot
 foreach ($name in @('convert.ps1', 'pdf2md-convert.cmd', 'start-ui.cmd', 'app.py')) {
     $src = Join-Path $repoRoot $name
-    if (Test-Path $src) {
-        Copy-Item $src (Join-Path $InstallDir $name) -Force
-    }
+    $dst = Join-Path $InstallDir $name
+    if (-not (Test-Path $src)) { continue }
+    # установка прямо в распакованный репозиторий: копировать файл самого в себя не нужно
+    if ([IO.Path]::GetFullPath($src) -eq [IO.Path]::GetFullPath($dst)) { continue }
+    Copy-Item $src $dst -Force
 }
 
 # --- веб-интерфейс ----------------------------------------------------------
