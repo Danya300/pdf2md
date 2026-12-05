@@ -1,0 +1,25 @@
+# Бинарники и модель поставляются в релизе, в git их не кладём
+*.exe
+*.zip
+yolo26n-doclaynet_ncnn_model/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Результаты конвертации
+assets/
+out/
+*.md
+!README.md
+!CHANGELOG.md
+
+# ОС и редакторы
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
